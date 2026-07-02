@@ -3,7 +3,7 @@
 A polished influencer discovery application built for the Wobb take-home assignment.
 
 ## Live Demo
-<!-- Add URL here if deployed to Vercel/Netlify -->
+https://wobb-assignment-opal.vercel.app/
 
 ## Getting Started
 
@@ -57,7 +57,6 @@ Open [http://localhost:5173](http://localhost:5173)
 ## Remaining Improvements
 - Unit tests with Vitest + Testing Library for store and filtering logic
 - E2E coverage with Playwright for shortlist add/remove/persist flow
-- Deploy to Vercel and add live URL
 - URL-based filter state for shareable searches
 - Compare view for shortlisted profiles
 - Progressive image loading placeholders
